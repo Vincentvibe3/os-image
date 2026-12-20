@@ -54,6 +54,7 @@ modules:
         - ibus-mozc
         # - kf6-kirigami-devel
         # - kf5-kirigami-devel
+        - network-manager-applet
         - screen
         - tmux
         - docker-cli
